@@ -6,11 +6,12 @@
 
 **The pursuit of speed is never finished.**
 
-An independent 3D racing simulator for Android, transitioning to open-source development.<br>
+An independent 3D racing simulator for Android, licensed under GNU GPLv3.<br>
 Build your machine. Master the circuit. Find the next tenth.
 
 [![Platform: Android](https://img.shields.io/badge/PLATFORM-ANDROID-26323D?style=flat-square&logo=android&logoColor=white)](https://github.com/bread-slices/APEX_RACING/releases)
 [![Game: Racing simulator](https://img.shields.io/badge/GENRE-RACING%20SIMULATOR-E04436?style=flat-square)](#the-apex-experience)
+[![License: GPLv3](https://img.shields.io/badge/LICENSE-GPLv3-E04436?style=flat-square)](LICENSE)
 [![Status: Preparing release](https://img.shields.io/badge/STATUS-PREPARING%20RELEASE-26323D?style=flat-square)](#get-apex)
 
 **[Downloads](https://github.com/bread-slices/APEX_RACING/releases) · [Features](#the-apex-experience) · [Game modes](#choose-your-race) · [Support](#join-the-grid)**
@@ -92,7 +93,9 @@ Include your build version, device, course, vehicle and steps to reproduce when 
 
 ## Open-source development
 
-APEX is moving to open-source development. This repository will serve as the home for public source, releases, community feedback and contributions. Source publication and the formal open-source license are pending; until a license is published, no additional reuse rights are granted.
+APEX is licensed under the [GNU General Public License, version 3](LICENSE) (GPL-3.0-only). This repository is the home for public source, releases, community feedback and contributions. You may use, study, modify and redistribute covered code under the GPLv3 terms. Source publication is pending. Third-party components retain their applicable licenses.
+
+See [contribution guidelines](CONTRIBUTING.md) for development standards.
 
 Signing credentials, private player data and third-party materials without redistribution permission must never be committed.
 
