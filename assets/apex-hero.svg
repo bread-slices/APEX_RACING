@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
+<title id="title">APEX Racing — Chase the perfect lap</title>
+<desc id="desc">Original motorsport graphic with white italic lettering, red accents and an abstract racing circuit on a dark background.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#07090d"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#ff6845"/><stop offset="1" stop-color="#c91528"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8292a0" stroke-opacity=".075"/></pattern>
+ <clipPath id="frame"><rect width="1280" height="430" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1280" height="430" fill="url(#bg)"/>
+<rect width="1280" height="430" fill="url(#grid)"/>
+<path d="M764 0h516v430H554z" fill="#131a23" opacity=".64"/>
+<path d="M1078 -44 857 475M1113 -44 892 475M1148 -44 927 475" stroke="#ea3344" stroke-width="1.5" opacity=".23"/>
+<g transform="translate(805 23) rotate(-12 210 190)">
+<path d="M54 306 78 246Q88 222 126 220L266 220Q303 220 315 186L341 113Q360 55 309 47L162 36Q124 34 111 70L91 129Q82 151 113 157L211 170Q248 175 238 206L189 342Q178 374 143 366L71 349Q38 342 54 306Z" fill="none" stroke="#090d13" stroke-width="36" stroke-linejoin="round"/>
+<path d="M54 306 78 246Q88 222 126 220L266 220Q303 220 315 186L341 113Q360 55 309 47L162 36Q124 34 111 70L91 129Q82 151 113 157L211 170Q248 175 238 206L189 342Q178 374 143 366L71 349Q38 342 54 306Z" fill="none" stroke="#515b67" stroke-width="23"/>
+<path d="M54 306 78 246Q88 222 126 220L266 220Q303 220 315 186L341 113Q360 55 309 47L162 36Q124 34 111 70L91 129Q82 151 113 157L211 170Q248 175 238 206L189 342Q178 374 143 366L71 349Q38 342 54 306Z" fill="none" stroke="#101720" stroke-width="18"/>
+<path d="M54 306 78 246Q88 222 126 220L266 220Q303 220 315 186L341 113Q360 55 309 47L162 36Q124 34 111 70L91 129Q82 151 113 157L211 170Q248 175 238 206L189 342Q178 374 143 366L71 349Q38 342 54 306Z" fill="none" stroke="#f65a48" stroke-width="2" stroke-dasharray="22 8" opacity=".92"/>
+<circle cx="266" cy="220" r="5" fill="#ff674c"/>
+<path d="M255 220h22M266 209v22" stroke="#fff" opacity=".7"/>
+</g>
+<rect x="58" y="49" width="34" height="4" fill="#ff4e42"/>
+<text x="105" y="57" fill="#bac5cf" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="14" letter-spacing="4">INDEPENDENT MOTORSPORT SIMULATION</text>
+<g transform="translate(69 84) skewX(-10)">
+<text x="0" y="132" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="164" letter-spacing="-8" fill="#f6f8fa">APEX</text>
+<path d="M8 151H479l-10 8H0Z" fill="url(#red)"/>
+<text x="3" y="207" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="44" letter-spacing="17" fill="#ff5748">RACING</text>
+</g>
+<text x="62" y="337" fill="#edf1f4" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700">CHASE THE PERFECT LAP.</text>
+<text x="64" y="368" fill="#9eabb9" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1">BUILD  /  TUNE  /  RACE  /  REPEAT</text>
+<path d="M0 421h1280v9H0z" fill="url(#red)"/>
+<text x="1213" y="392" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#9ba9b7">ANDROID EDITION</text>
+</g></svg>
