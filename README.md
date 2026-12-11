@@ -20,6 +20,15 @@ Build your machine. Master the circuit. Find the next tenth.
 
 ---
 
+> [!WARNING]
+> **Photosensitivity / seizure warning**
+>
+> APEX Racing contains flashing lights, strobe effects, rapidly changing visual patterns and high-speed imagery that may trigger seizures in people with photosensitive epilepsy or other sensitivities, including people with no previous history of seizures.
+>
+> If you have epilepsy or a history of seizures, consult a healthcare professional before playing. Stop playing immediately if you experience dizziness, altered vision, muscle twitching, disorientation or other unusual symptoms, and seek medical advice before resuming play.
+
+---
+
 ## The APEX experience
 
 APEX puts the engineering behind a race car in your hands. From the garage to the final corner, every setup decision is an opportunity to improve your lap. Compete against challenging opponents, refine your driving technique and explore technical circuits built for speed, precision and control.
