@@ -1,0 +1,23 @@
+# Signing and secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+local.properties
+keystore.properties
+signing.properties
+# Local build output and binary release assets
+build/
+.gradle/
+*.apk
+*.aab
+*.so
+*.o
+# Private data
+*.csv
+*.log
+saves/
+telemetry/
