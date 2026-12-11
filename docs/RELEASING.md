@@ -1,6 +1,6 @@
 # Release procedure
 
-1. Select an explicitly approved build; retain its original source and reproducible build script privately.
+1. Select an explicitly approved build; retain its exact source and reproducible build script, and publish the reviewed source corresponding to the release once the open-source license is selected. Check bundled dependencies and assets for redistribution permissions, and exclude secrets and private data.
 2. Run the full regression suite, including AI pace, wall contacts, vehicle collisions, save migration and multiplayer network stress. Record results and distinguish simulated tests from device tests.
 3. Verify Android package identity, monotonically increasing version code, release signing certificate continuity, supported SDK levels and 16 KB native-library and packaging alignment.
 4. Test installation and updates on supported Android hardware; check frame pacing, thermal behavior and multiplayer on the Galaxy A26 or equivalent target device.
