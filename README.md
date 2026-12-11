@@ -1,33 +1,103 @@
+<div align="center">
+
+<img src="assets/apex-hero.svg" alt="APEX Racing — Chase the perfect lap" width="100%">
+
 # APEX Racing
 
-APEX is an independent 3D racing simulator for Android, featuring customizable vehicles, technical circuits, competitive AI, driver assists and two-player multiplayer.
+**The pursuit of speed is never finished.**
 
-## Downloads
+An independent 3D racing simulator for Android.<br>
+Build your machine. Master the circuit. Find the next tenth.
 
-Approved Android builds will be published under [Releases](https://github.com/bread-slices/APEX_RACING/releases). This repository is being prepared for distribution; no downloadable build is included in the initial setup.
+[![Platform: Android](https://img.shields.io/badge/PLATFORM-ANDROID-26323D?style=flat-square&logo=android&logoColor=white)](https://github.com/bread-slices/APEX_RACING/releases)
+[![Game: Racing simulator](https://img.shields.io/badge/GENRE-RACING%20SIMULATOR-E04436?style=flat-square)](#the-apex-experience)
+[![Status: Preparing release](https://img.shields.io/badge/STATUS-PREPARING%20RELEASE-26323D?style=flat-square)](#get-apex)
 
-- **Stable releases:** builds approved for general use.
-- **Pre-releases:** optional experimental or testing builds, clearly labeled.
-- Each published build should include its version, release notes, installation requirements and SHA-256 checksum.
+**[Downloads](https://github.com/bread-slices/APEX_RACING/releases) · [Features](#the-apex-experience) · [Game modes](#choose-your-race) · [Support](#join-the-grid)**
 
-## Features
+</div>
 
-- Vehicle tuning, performance classes and garage customization.
-- Career events, quick races, testing and lap records.
-- Tefla and Tefla Pro driver assistance.
-- Touch controls, optional controller support and configurable HUD.
-- Two-player multiplayer.
+---
 
-## Installation
+## The APEX experience
 
-Download an approved APK from Releases when available. Android may ask for permission to install apps from the downloading application. Existing installations require a compatible signing certificate and application ID to update without uninstalling. Back up important game data before testing a pre-release.
+APEX puts the engineering behind a race car in your hands. From the garage to the final corner, every setup decision is an opportunity to improve your lap. Compete against challenging opponents, refine your driving technique and explore technical circuits built for speed, precision and control.
 
-## Feedback
+| | |
+| :--- | :--- |
+| **01 / Engineer your machine**<br>Build across performance classes. Tune transmissions, gear ratios, suspension, camber, tires, forced induction and more. | **02 / Race intelligent opponents**<br>Challenge competitive AI with adaptive racing trajectories, overtaking and collision awareness. |
+| **03 / Master the circuit**<br>Navigate elevation changes, banked corners, tunnels, bridges and high-speed straights across distinctive courses. | **04 / Drive your way**<br>Touch-first controls, customizable HUD layouts, optional controller input and configurable driving assistance. |
+| **05 / Push the limits**<br>Explore engine upgrades, nitrous and advanced vehicle systems. Find the balance between outright speed and control. | **06 / Race together**<br>Challenge another player in two-player multiplayer, with race lobbies and post-race standings. |
 
-Use [Issues](https://github.com/bread-slices/APEX_RACING/issues) to report reproducible problems. Include the build version, device, Android version, affected mode and steps to reproduce. Remove personal information from logs and telemetry before attaching them.
+## Choose your race
 
-## Release policy
+| Mode | Experience |
+| :--- | :--- |
+| **Career** | Progress through events, earn rewards and unlock new opportunities. |
+| **Quick Race** | Get straight onto the grid and compete against AI. |
+| **Endless Testing** | Refine setups, chase ghost laps, study telemetry and improve your records. |
+| **Multiplayer** | Take on another driver in head-to-head racing. |
 
-See [release process](docs/RELEASING.md), [changelog](CHANGELOG.md) and [security guidance](SECURITY.md).
+## Precision meets intelligence
 
-This is a public distribution and feedback repository. Publishing source code, private development builds, signing credentials or player data is not part of this initial setup. No open-source license is granted by this repository.
+**Tefla** and **Tefla Pro** bring configurable computer-assisted driving to APEX. Explore predictive braking, racing-line assistance and advanced trajectory control, while retaining the freedom to drive manually.
+
+## Circuits with character
+
+From technical elevation changes to expansive high-speed layouts, each course presents its own challenge.
+
+- **Eifel** — a technical benchmark for driver and machine.
+- **Fujimi Kaido** — winding elevation changes and layered routes.
+- **Zenith Causeway** — flowing, approachable high-speed racing.
+- **Obsidian Pass** — dramatic jumps and demanding terrain.
+- **Solstice Dominion** — an expansive desert flagship.
+
+Day and night variants are available in the game; course and mode availability may vary by build.
+
+---
+
+## Get APEX
+
+> **Release status:** Preparing for public distribution. No approved APK has been published to this repository yet.
+
+[![View Android releases](https://img.shields.io/badge/VIEW%20ANDROID%20RELEASES-E04436?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bread-slices/APEX_RACING/releases)
+
+| Release channel | Purpose |
+| :--- | :--- |
+| **Stable** | Approved public builds, with release notes and checksums. |
+| **Pre-release** | Optional testing builds; may contain known issues or experimental changes. |
+
+**Platform:** Android. Exact compatibility requirements will accompany each release.
+
+### Installation
+
+1. Open the [Releases page](https://github.com/bread-slices/APEX_RACING/releases) and select an approved build when available.
+2. Download its APK and verify the published SHA-256 checksum.
+3. Install the APK. Android may request permission to install apps from your downloading application.
+4. For updates, retain the existing installation if the signing certificate and application ID match. Back up important game data before testing experimental builds.
+
+Google Play availability has not been announced. Use only approved distribution channels.
+
+## Join the grid
+
+Help shape APEX by sharing reproducible bug reports, thoughtful suggestions and feedback.
+
+[Report a bug](https://github.com/bread-slices/APEX_RACING/issues/new?template=bug_report.md) · [Suggest a feature](https://github.com/bread-slices/APEX_RACING/issues/new?template=feature_request.md) · [Browse issues](https://github.com/bread-slices/APEX_RACING/issues)
+
+Include your build version, device, course, vehicle and steps to reproduce when relevant. Please remove personal information from logs and telemetry before sharing.
+
+## Release information
+
+[Changelog](CHANGELOG.md) · [Release process](docs/RELEASING.md) · [Security](SECURITY.md)
+
+This is the public distribution and feedback repository for APEX Racing. Game source code, signing credentials and private development builds are not distributed here. No open-source license is granted by this repository.
+
+---
+
+<div align="center">
+
+**APEX RACING**
+
+*The next tenth is yours.*
+
+</div>
