@@ -6,7 +6,7 @@
 
 **The pursuit of speed is never finished.**
 
-An independent 3D racing simulator for Android.<br>
+An independent 3D racing simulator for Android, transitioning to open-source development.<br>
 Build your machine. Master the circuit. Find the next tenth.
 
 [![Platform: Android](https://img.shields.io/badge/PLATFORM-ANDROID-26323D?style=flat-square&logo=android&logoColor=white)](https://github.com/bread-slices/APEX_RACING/releases)
@@ -90,7 +90,11 @@ Include your build version, device, course, vehicle and steps to reproduce when 
 
 [Changelog](CHANGELOG.md) · [Release process](docs/RELEASING.md) · [Security](SECURITY.md)
 
-This is the public distribution and feedback repository for APEX Racing. Game source code, signing credentials and private development builds are not distributed here. No open-source license is granted by this repository.
+## Open-source development
+
+APEX is moving to open-source development. This repository will serve as the home for public source, releases, community feedback and contributions. Source publication and the formal open-source license are pending; until a license is published, no additional reuse rights are granted.
+
+Signing credentials, private player data and third-party materials without redistribution permission must never be committed.
 
 ---
 
